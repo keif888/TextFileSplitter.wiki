@@ -2,6 +2,8 @@
 
 This SSIS component is designed to take a text file and spit it out into multiple outputs.
 
+See the [[How To Use]] wiki for help...
+
 ## For example:
 
 You have a text file that has a code at the start of each line that describes what else is on that line.  Each field on the file is separated with the pipe character.
