@@ -7,8 +7,8 @@ This SSIS component is designed to take a text file and spit it out into multipl
 You have a text file that has a code at the start of each line that describes what else is on that line.  Each field on the file is separated with the pipe character.
 
 - 001 is the start of an invoice header
-- 002 is a header record
-- 003 is a child of a header record, and is the items on an invoice
+- 002 is a customer record
+- 003 is a child of a header record (001), and is the items on an invoice
 - 004 is the payment details of an invoice.
 
 eg.
